@@ -1,4 +1,4 @@
-x=int(input("Whats x?"))
-y=int(input("whats y"))
+x=int(input("Whats  are x?"))
+y=int(input("whats yend?"))
 z=x*y
-print("The multpctn is",z) 
+print("The multiplication is",z) 
