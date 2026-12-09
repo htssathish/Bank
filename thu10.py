@@ -1,0 +1,7 @@
+Name=input("What is Name?")
+Age=input("Whats age?")
+City=input("Whats ur city?")
+State=input("whats ur state?")
+Country=input("Whats ur country?")
+Continental=input("whats ur Continental?")
+print("The Name is%s\nThe age is%s\nThe city is%s\nThe State is%s\nThe Country is%s\nThe Continental is%s"%(Name,Age,City,State,Country,Continental))
